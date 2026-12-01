@@ -1,0 +1,6 @@
+BLACK CRIMSON V3 — Local verification
+PASS: JavaScript syntax (node --check).
+PASS: HTML unique IDs, internal anchor targets, local image paths.
+PASS: Chromium at 320, 390, 768 and 1440 CSS pixels: Arabic/English layouts, no horizontal document overflow, all 25 cards, enterprise collection (10 cards), search, category filters, detail dialog and Escape close, deep-link reset, readiness checklist and FAQ, all image decode, no JS/console errors.
+PASS: essential content and contact link visible with JavaScript disabled.
+LIMITATION: Chromium environment blocked direct local and preview-URL navigation. Browser tests used set_content with the same CSS, JS and embedded image bytes, with SHA-256 CSP hashes for the inline version. Separate-file paths were checked statically; no live deployment or end-to-end external WhatsApp link validation performed. No performance benchmark or full security audit claimed.
